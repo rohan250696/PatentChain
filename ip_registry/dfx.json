@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "ip_registry_backend": {
+      "main": "src/ip_registry_backend/main.mo",
+      "type": "motoko"
+    },
+    "ip_registry_frontend": {
+      "dependencies": [
+        "ip_registry_backend"
+      ],
+      "source": [
+        "src/ip_registry_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "ip_registry_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
